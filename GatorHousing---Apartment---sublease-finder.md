@@ -1,6 +1,4 @@
-# GatorHousing - Apartment / sublease finder Website
-
-	Online marketplace enabling people to lease or rent apartments
+Online marketplace enabling people to lease or rent apartments
 
 ## Getting Started
 
