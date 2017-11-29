@@ -236,7 +236,7 @@
     `curl http://127.0.0.1:3000/get_id?id=12345cf234`
 
 
-**5) Apartment/House sublease DELETE API with id **
+**5) Apartment/House sublease DELETE API with id**
 ----
   This API is used to delete the apartments present in the DB corresponding to a particular id.
 
@@ -643,7 +643,7 @@
     `curl http://127.0.0.1:3000/mulfilters`
 
 	
-**13) Apartment/House sublease GET lease data posted between dates **
+**13) Apartment/House sublease GET lease data posted between dates**
 ----
   This API is used to get lease data posted between two dates.
 
@@ -688,7 +688,7 @@
 
     `curl http://127.0.0.1:3000/date?min=2017-10&max=2018-05`
 
-**14) Apartment/House sublease GET lease data posted with rents in the given range **
+**14) Apartment/House sublease GET lease data posted with rents in the given range**
 ----
   This API is used to get lease data with rent ranging between minimum and the maximum price value given.
 
@@ -733,7 +733,7 @@
 
     `curl http://127.0.0.1:3000/price?min=400&max=1000`
 
-**15) Apartment/House sublease send email API **
+**15) Apartment/House sublease send email API**
 ----
   This API is used to send email to the owner.
 
