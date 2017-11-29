@@ -1,24 +1,24 @@
 ## Backend API Description
 
 # Table of Contents
-1. [Apartment/House sublease ADD API](#add)
-1. [Apartment/House sublease GET ALL API](#get-all)
-1. [Apartment/House sublease DELETE ALL API](#delete-all)
-1. [Apartment/House sublease GET API with id](#get-id)
-1. [Apartment/House sublease DELETE API with id](#delete-id)
-1. [Apartment/House sublease GET GEOSEARCH API](#geosearch)
-1. [User Sign-up API](#sign-up)
-1. [User Login API](#login)
-1. [Apartment/House sublease POST lease information](#lease-info)
-1. [Apartment/House sublease POST leasemetadata information](#leasemetadata)
-1. [Apartment/House sublease GET leasemetadata](#get-leasemetadata)
-1. [Apartment/House sublease GET multiple filters](#get-multiple-filters)
-1. [Apartment/House sublease GET lease data posted between dates](#lease-between-dates)
-1. [Apartment/House sublease GET lease data posted with rents in the given range](#lease-rent-range)
-1. [Apartment/House sublease send email API](#send-email)
+1. [Sublease ADD API](#sublease-add-api)
+1. [Sublease GET ALL API](#sublease-get-all-api)
+1. [Sublease DELETE ALL API](#sublease-delete-all-api)
+1. [Sublease GET API with id](#sublease-get-api-with-id)
+1. [Sublease DELETE API with id](#sublease-delete-api-with-id)
+1. [Sublease GET GEOSEARCH API](#sublease-get-geosearch-api)
+1. [User Sign up API](#user-sign-up-api)
+1. [User Login API](#user-login-api)
+1. [Sublease POST lease information](#sublease-post-lease-information)
+1. [Sublease POST leasemetadata information](#sublease-post-leasemetadata-information)
+1. [Sublease GET leasemetadata](#sublease-get-leasemetadata)
+1. [Sublease GET multiple filters](#sublease-get-multiple-filters)
+1. [Sublease GET lease data posted between dates](#sublease-get-lease-data-posted-between-dates)
+1. [Sublease GET lease data posted with rents in the given range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
+1. [Send email API](#send-email-api)
 
-**1) Apartment/House sublease ADD API**
-----
+## Sublease ADD API
+
   This API is used to add or post new sublease apartments.
 
 * **URL**
@@ -114,8 +114,8 @@
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/add`
 
 
-**2) Apartment/House sublease GET ALL API**
-----
+## Sublease GET ALL API
+
   This API is used to get all the apartments present in the DB.
 
 * **URL**
@@ -161,8 +161,8 @@
 
 
 
-**3) Apartment/House sublease DELETE ALL API**
-----
+## Sublease DELETE ALL API
+
   This API is used to delete all the apartments present in the DB.
 
 * **URL**
@@ -207,8 +207,8 @@
     `curl -X "DELETE" http://127.0.0.1:3000/delete`
 
 
-**4) Apartment/House sublease GET API with id**
-----
+## Sublease GET API with id
+
   This API is used to get a specific apartment, if it is present in the DB corresponding to a particular id.
 
 * **URL**
@@ -253,8 +253,8 @@
     `curl http://127.0.0.1:3000/get_id?id=12345cf234`
 
 
-**5) Apartment/House sublease DELETE API with id**
-----
+## Sublease DELETE API with id
+
   This API is used to delete the apartments present in the DB corresponding to a particular id.
 
 * **URL**
@@ -299,8 +299,8 @@
     `curl -X "DELETE" http://127.0.0.1:3000/delete_id?id=12334cf2`
 
 
-**6) Apartment/House sublease GET GEOSEARCH API**
-----
+## Sublease GET GEOSEARCH API
+
   This API is used to get all the apartments present in the DB within the radius of the lat and lon search points.
 
 * **URL**
@@ -344,8 +344,8 @@
 
     `curl http://127.0.0.1:3000/geosearch?lat=40.12&lon=-12.30`
 
-**7) User Sign-up API**
-----
+## User Sign-up API
+
   This API is used to sign up a new user.
 
 * **URL**
@@ -393,8 +393,8 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/signup`
 
-**8) User Login API**
-----
+## User Login API
+
   This API is used for logging in an existing user.
 
 * **URL**
@@ -440,8 +440,8 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/login?username=sapt`
 
-**9) Apartment/House sublease POST lease information**
-----
+## Sublease POST lease information
+
   This API is used for inserting lease information in the database.
 
 * **URL**
@@ -510,8 +510,8 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/lease`
 
-**10) Apartment/House sublease POST leasemetadata information**
-----
+## Sublease POST leasemetadata information
+
   This API is used for inserting leasemetadata information such as image files , rent, location etc. in the database.
 
 * **URL**
@@ -567,8 +567,8 @@
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/leasemetadata`
 
 	
-**11) Apartment/House sublease GET leasemetadata**
-----
+## Sublease GET leasemetadata
+
   This API is used to get content of type leasemetadata.
 
 * **URL**
@@ -614,8 +614,8 @@
 
 
 
-**12) Apartment/House sublease GET multiple filters**
-----
+## Sublease GET multiple filters
+
   This API is used to get lease data after applying multiple filters.
 
 * **URL**
@@ -660,8 +660,8 @@
     `curl http://127.0.0.1:3000/mulfilters`
 
 	
-**13) Apartment/House sublease GET lease data posted between dates**
-----
+## Sublease GET lease data posted between dates
+
   This API is used to get lease data posted between two dates.
 
 * **URL**
@@ -705,8 +705,8 @@
 
     `curl http://127.0.0.1:3000/date?min=2017-10&max=2018-05`
 
-**14) Apartment/House sublease GET lease data posted with rents in the given range**
-----
+## Sublease GET lease data posted with rents in the given range
+
   This API is used to get lease data with rent ranging between minimum and the maximum price value given.
 
 * **URL**
@@ -750,8 +750,8 @@
 
     `curl http://127.0.0.1:3000/price?min=400&max=1000`
 
-**15) Apartment/House sublease send email API**
-----
+## Send email API
+
   This API is used to send email to the owner.
 
 * **URL**
