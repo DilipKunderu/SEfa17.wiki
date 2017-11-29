@@ -493,9 +493,9 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/lease`
 
-**10) API for posting leasemetada information**
+**10) API for posting leasemetadata information**
 ----
-  This API is used for inserting leasemetada information such as image files , rent, location etc. in the database.
+  This API is used for inserting leasemetadata information such as image files , rent, location etc. in the database.
 
 * **URL**
 
