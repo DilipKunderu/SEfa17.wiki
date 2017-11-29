@@ -20,7 +20,7 @@ Online marketplace enabling people to lease or rent apartments
     1) Clone the repository and go to the /backend folder
     2) Run npm install -> This will download all the dependencies
     3) Run npm start to start the server.
-    4) Open localhsot:3000 and it should print a welcome message 
+    4) Open localhost:3000 and it should print a welcome message 
 ```
 
 
