@@ -1,5 +1,22 @@
 ## Backend API Description
 
+# Table of Contents
+1. [Apartment/House sublease ADD API](#add)
+1. [Apartment/House sublease GET ALL API](#get-all)
+1. [Apartment/House sublease DELETE ALL API](#delete-all)
+1. [Apartment/House sublease GET API with id](#get-id)
+1. [Apartment/House sublease DELETE API with id](#delete-id)
+1. [Apartment/House sublease GET GEOSEARCH API](#geosearch)
+1. [User Sign-up API](#sign-up)
+1. [User Login API](#login)
+1. [Apartment/House sublease POST lease information](#lease-info)
+1. [Apartment/House sublease POST leasemetadata information](#leasemetadata)
+1. [Apartment/House sublease GET leasemetadata](#get-leasemetadata)
+1. [Apartment/House sublease GET multiple filters](#get-multiple-filters)
+1. [Apartment/House sublease GET lease data posted between dates](#lease-between-dates)
+1. [Apartment/House sublease GET lease data posted with rents in the given range](#lease-rent-range)
+1. [Apartment/House sublease send email API](#send-email)
+
 **1) Apartment/House sublease ADD API**
 ----
   This API is used to add or post new sublease apartments.
@@ -423,7 +440,7 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/login?username=sapt`
 
-**9) API for posting lease information**
+**9) Apartment/House sublease POST lease information**
 ----
   This API is used for inserting lease information in the database.
 
@@ -493,7 +510,7 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/lease`
 
-**10) API for posting leasemetadata information**
+**10) Apartment/House sublease POST leasemetadata information**
 ----
   This API is used for inserting leasemetadata information such as image files , rent, location etc. in the database.
 
