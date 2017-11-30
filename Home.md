@@ -1,32 +1,26 @@
-GatorHousing   Apartment   sublease finder
+# GatorHousing   
+## Apartment sublease finder
 
-Online marketplace enabling people to lease or rent apartments
+Online marketplace enabling people to lease or rent apartments. First release developed toward academic credit for CEN5035 Software Engineering Course at the University of Florida.
 
-## Getting Started
+##### Broad Prerequisites
+* [Angular 4](https://www.angular.io "Angular homepage")
+* [Angular Material](https://material.angular.io "Material Design") 
+* [Angular Google Maps](https://angular-maps.com/ "agm-map/sebm-map")
+* [ElasticSearch](https://elastic.co "Elastic search")
+* [Protractor](http://www.protractortest.org/#/ "E2E testing")
+* [Karma](https://karma-runner.github.io/1.0/index.html "Unit testing")
+* [Mocha](https://mochajs.org/ "Backend testing")
 
-    The following instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
-
-### Prerequisites
-
- `` 1) 'Angular 4'
-    2)  Node.JS
-    3)  Elasticsearch``
-
-### Installing
-
-    A step by step series that tells you how to get a development env running
-
-```
-    1) Clone the repository and go to the /backend folder
-    2) Run npm install -> This will download all the dependencies
-    3) Run npm start to start the server.
-    4) Open localhost:3000 and it should print a welcome message 
-```
-
-
-## Running the tests
-
-    To run the automated test cases for this system
-
-```
-    Go to the /backend folder and run npm test command. This should start the automated test cases. 
+ ## How To Run
+ 1. `npm install` - To install all required node modules
+ 2. `ng build` - To build the angular app
+ 3. `elasticsearch` - To be run in a separate terminal to start the elasticsearch server
+ 4. `node www` - To be run in a separate terminal to start the node server 
+ 5. In a browser, go to "localhost:4200" to access the website
+ 
+ ## Team Members:
+* Dilip Kunderu
+* Saptarshi Chakraborty
+* Meghana Madineni
+* Pallavi Raman
