@@ -1,6 +1,6 @@
-## Backend API Description
+## Back end API Description
 
-# Table of Contents
+## Table of Contents
 1. [Sublease ADD API](#sublease-add-api)
 1. [Sublease GET ALL API](#sublease-get-all-api)
 1. [Sublease DELETE ALL API](#sublease-delete-all-api)
@@ -19,7 +19,7 @@
 
 ## Sublease ADD API
 
-  This API is used to add or post new sublease apartments.
+  This API is used to add or post new sublease information.
 
 * **URL**
 
@@ -97,7 +97,20 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : the identifier of the newly listed apartment }`
+    **Content:** 
+   `{ 
+     "_index": "housing",
+     "_type": "lease",
+     "_id": "5a24298a0d50dcaec23c4c29000002",
+     "_version": 1,
+     "result": "created",
+     "_shards": {
+         "total": 2,
+         "successful": 1,
+         "failed": 0
+    },
+    "created": true
+ }`
  
 * **Error Response:**
 
@@ -116,7 +129,7 @@
 
 ## Sublease GET ALL API
 
-  This API is used to get all the apartments present in the DB.
+  This API is used to get all the listings information present in the DB.
 
 * **URL**
 
@@ -137,7 +150,186 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `[{ id : the identifier of the newly listed apartment }] -> [id1, id2, id3]`
+    **Content:** `{
+    "took": 478,
+    "timed_out": false,
+    "_shards": {
+        "total": 5,
+        "successful": 5,
+        "skipped": 0,
+        "failed": 0
+    },
+    "hits": {
+        "total": 9,
+        "max_score": 1,
+        "hits": [
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a136ca404ef29aec23c101d000005",
+                "_score": 1,
+                "_source": {}
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a136943015683aec23c101d000002",
+                "_score": 1,
+                "_source": {
+                    "owner": "",
+                    "zipcode": "",
+                    "description": "",
+                    "roomtype": "",
+                    "bathrooms": "",
+                    "bedrooms": "",
+                    "airconditioning": false,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a136c310c9f7faec23c101d000004",
+                "_score": 1,
+                "_source": {
+                    "owner": "",
+                    "zipcode": "",
+                    "description": "",
+                    "roomtype": "",
+                    "bathrooms": "",
+                    "bedrooms": "",
+                    "airconditioning": false,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a21d4ac0c264daec23cc42c000002",
+                "_score": 1,
+                "_source": {
+                    "owner": "abc",
+                    "location": "fefefwef",
+                    "zipcode": "342342354",
+                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "roomtype": "edfsef",
+                    "bathrooms": "fef,efwef",
+                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "airconditioning": true,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a1f8412005925aec23cd831000004",
+                "_score": 1,
+                "_source": {
+                    "owner": "abc",
+                    "location": "fefefwef",
+                    "zipcode": "342342354",
+                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "roomtype": "edfsef",
+                    "bathrooms": "fef,efwef",
+                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "airconditioning": true,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a21b33d016250aec23c281d000003",
+                "_score": 1,
+                "_source": {
+                    "owner": "abc",
+                    "location": "fefefwef",
+                    "zipcode": "342342354",
+                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "roomtype": "edfsef",
+                    "bathrooms": "fef,efwef",
+                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "airconditioning": true,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a24298a0d50dcaec23c4c29000002",
+                "_score": 1,
+                "_source": {
+                    "owner": "abc",
+                    "location": "fefefwef",
+                    "zipcode": "342342354",
+                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "roomtype": "edfsef",
+                    "bathrooms": "fef,efwef",
+                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "airconditioning": true,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a1369bb090694aec23c101d000003",
+                "_score": 1,
+                "_source": {
+                    "owner": "",
+                    "zipcode": "",
+                    "description": "",
+                    "roomtype": "",
+                    "bathrooms": "",
+                    "bedrooms": "",
+                    "airconditioning": false,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            },
+            {
+                "_index": "housing",
+                "_type": "lease",
+                "_id": "5a21b40c0df5eaaec23c9013000003",
+                "_score": 1,
+                "_source": {
+                    "owner": "abc",
+                    "location": "fefefwef",
+                    "zipcode": "342342354",
+                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "roomtype": "edfsef",
+                    "bathrooms": "fef,efwef",
+                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
+                    "airconditioning": true,
+                    "washer_dryer": true,
+                    "wheelchair_accessible": true,
+                    "pool": true,
+                    "gym": true
+                }
+            }
+        ]
+    }
+}`
  
 * **Error Response:**
 
@@ -163,7 +355,7 @@
 
 ## Sublease DELETE ALL API
 
-  This API is used to delete all the apartments present in the DB.
+  This API is used to delete all the listings present in the DB.
 
 * **URL**
 
@@ -209,11 +401,13 @@
 
 ## Sublease GET API with id
 
-  This API is used to get a specific apartment, if it is present in the DB corresponding to a particular id.
+  This API is used to get a specific listing information, if it is present in the DB corresponding to a particular id.
 
 * **URL**
 
   `http:// IP Address:3000/get_id?id=some id`
+
+   **Sample URL**: `http://localhost:3000/get_id?id=5a1f83f70a5f41aec23cd831000003`
 
 * **Method:**
   
@@ -230,7 +424,26 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `[{ information about the element with specific id }] `
+    **Content:** `[{ information about the element with specific id }]`
+
+    **Sample Response**:`{
+       "_index": "housing",
+       "_type": "leasemetadata",
+       "_id": "5a1f83f70a5f41aec23cd831000003",
+       "_version": 1,
+       "found": true,
+       "_source": {
+          "searchid": "1239",
+          "title": "first lease app",
+          "rent": "502",
+          "geolocation": {
+              "lat": "40",
+              "lon": "79"
+          },
+          "images": []
+      }
+}`
+   
  
 * **Error Response:**
 
@@ -255,7 +468,7 @@
 
 ## Sublease DELETE API with id
 
-  This API is used to delete the apartments present in the DB corresponding to a particular id.
+  This API is used to delete the listing present in the DB corresponding to a particular id.
 
 * **URL**
 
@@ -276,7 +489,7 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `[{ id : the identifier of the newly listed apartment }] -> [id1, id2, id3]`
+    **Content:** `[Deleted]`
  
 * **Error Response:**
 
@@ -301,11 +514,13 @@
 
 ## Sublease GET GEOSEARCH API
 
-  This API is used to get all the apartments present in the DB within the radius of the lat and lon search points.
+  This API is used to get all the listings present in the DB within the radius of the latitude and longitude search points.
 
 * **URL**
 
   `http:// IP Address:3000/geosearch?lat=some latitude&lon=some longitude`
+  
+   **Sample URL**: `http://localhost:3000/geosearch?lat=40&lon=79`
 
 * **Method:**
   
@@ -313,7 +528,7 @@
   
 *  **URL Params**
 
-   `latitude and longitude``
+   `latitude and longitude`
 
 * **Data Params**
 
@@ -323,7 +538,182 @@
 
   * **Code:** 200 <br />
     **Content:** `{ Array of search results }`
- 
+    
+    **Sample Response** : `[
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f83f70a5f41aec23cd831000003",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b3360c372eaec23c281d000002",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b4120deadcaec23c9013000004",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f843d05ad3eaec23cd831000006",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b3ff01b571aec23c9013000002",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b33e018d5caec23c281d000004",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f842c0e0ce5aec23cd831000005",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    }
+]`
+
 * **Error Response:**
 
   * **Code:** 401 UNAUTHORIZED <br />
@@ -488,7 +878,7 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `Added and the entire content as result`
+    **Content:** `Added[object Object]`
  
 * **Error Response:**
 
@@ -591,6 +981,260 @@
 
   * **Code:** 200 <br />
     **Content:** `[{ Meta data of all the leases present in the database}] `
+
+    **Sample Response**: `[
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f83f70a5f41aec23cd831000003",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a243110030bd8aec23c4c29000004",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f832704d0ffaec23cd831000002",
+        "_score": 1,
+        "_source": {
+            "owner": "Saptarshi",
+            "email": "saptarshi@email",
+            "title": "Sd",
+            "zipcode": "SX",
+            "description": "SC",
+            "rent": "34",
+            "geolocation": {
+                "lat": "51.39463590658568",
+                "lon": "7.82249428331852"
+            },
+            "startdate": "2017-10",
+            "enddate": "2017-10",
+            "images": [],
+            "roomtype": "Apartment",
+            "bathrooms": "",
+            "bedrooms": "",
+            "internet": "1",
+            "airconditioning": "0",
+            "washer_dryer": "1",
+            "private_bathroom": "0",
+            "wheelchair_accessible": "0",
+            "pool": "0",
+            "gym": "0"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b3360c372eaec23c281d000002",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b4120deadcaec23c9013000004",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f843d05ad3eaec23cd831000006",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f7dd20ebe47aec23cc813000004",
+        "_score": 1,
+        "_source": {
+            "owner": "Saptarshi",
+            "email": "saptarshi@email",
+            "title": "Meghana",
+            "zipcode": "ma",
+            "description": "dasd",
+            "rent": "12",
+            "geolocation": {
+                "lat": "52.59859905534223",
+                "lon": "11.382750570774078"
+            },
+            "startdate": "2017-10",
+            "enddate": "2017-10",
+            "images": [],
+            "roomtype": "Apartment",
+            "bathrooms": "",
+            "bedrooms": "",
+            "internet": "1",
+            "airconditioning": "0",
+            "washer_dryer": "1",
+            "private_bathroom": "0",
+            "wheelchair_accessible": "0",
+            "pool": "0",
+            "gym": "0"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b3ff01b571aec23c9013000002",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b33e018d5caec23c281d000004",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f842c0e0ce5aec23cd831000005",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    }
+]`
+
  
 * **Error Response:**
 
@@ -668,6 +1312,8 @@
 
   `http:// IP Address:3000/date`
 
+  **Sample URL**:`http://localhost:3000/date?min=2017-10&max=2018-05`
+
 * **Method:**
   
      `GET`
@@ -684,6 +1330,226 @@
 
   * **Code:** 200 <br />
     **Content:** `Lease data obtained between min date and max date. `
+
+    **Sample Response**:`[
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f832704d0ffaec23cd831000002",
+        "_score": 2,
+        "_source": {
+            "owner": "Saptarshi",
+            "email": "saptarshi@email",
+            "title": "Sd",
+            "zipcode": "SX",
+            "description": "SC",
+            "rent": "34",
+            "geolocation": {
+                "lat": "51.39463590658568",
+                "lon": "7.82249428331852"
+            },
+            "startdate": "2017-10",
+            "enddate": "2017-10",
+            "images": [],
+            "roomtype": "Apartment",
+            "bathrooms": "",
+            "bedrooms": "",
+            "internet": "1",
+            "airconditioning": "0",
+            "washer_dryer": "1",
+            "private_bathroom": "0",
+            "wheelchair_accessible": "0",
+            "pool": "0",
+            "gym": "0"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b4120deadcaec23c9013000004",
+        "_score": 2,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f843d05ad3eaec23cd831000006",
+        "_score": 2,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f7dd20ebe47aec23cc813000004",
+        "_score": 2,
+        "_source": {
+            "owner": "Saptarshi",
+            "email": "saptarshi@email",
+            "title": "Meghana",
+            "zipcode": "ma",
+            "description": "dasd",
+            "rent": "12",
+            "geolocation": {
+                "lat": "52.59859905534223",
+                "lon": "11.382750570774078"
+            },
+            "startdate": "2017-10",
+            "enddate": "2017-10",
+            "images": [],
+            "roomtype": "Apartment",
+            "bathrooms": "",
+            "bedrooms": "",
+            "internet": "1",
+            "airconditioning": "0",
+            "washer_dryer": "1",
+            "private_bathroom": "0",
+            "wheelchair_accessible": "0",
+            "pool": "0",
+            "gym": "0"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b33e018d5caec23c281d000004",
+        "_score": 2,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f842c0e0ce5aec23cd831000005",
+        "_score": 2,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a24305a052c3eaec23c4c29000003",
+        "_score": 2,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    }
+]`
  
 * **Error Response:**
 
@@ -713,6 +1579,8 @@
 
   `http:// IP Address:3000/price`
 
+   **Sample URL**:`http://localhost:3000/price?min=500&max=600`
+
 * **Method:**
   
      `GET`
@@ -729,6 +1597,228 @@
 
   * **Code:** 200 <br />
     **Content:** `Lease data obtained ranging between minimum rent and maximum rent provided. `
+
+    **Sample Response**:`[
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f83f70a5f41aec23cd831000003",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a243110030bd8aec23c4c29000004",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b3360c372eaec23c281d000002",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b4120deadcaec23c9013000004",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f843d05ad3eaec23cd831000006",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b3ff01b571aec23c9013000002",
+        "_score": 1,
+        "_source": {
+            "searchid": "1239",
+            "title": "first lease app",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "images": []
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a21b33e018d5caec23c281d000004",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a1f842c0e0ce5aec23cd831000005",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    },
+    {
+        "_index": "housing",
+        "_type": "leasemetadata",
+        "_id": "5a24305a052c3eaec23c4c29000003",
+        "_score": 1,
+        "_source": {
+            "owner": "sapt",
+            "email": "ssaptarshii@ufl.edu",
+            "title": "first lease house",
+            "zipcode": "32608",
+            "description": "new house in midtown",
+            "rent": "502",
+            "geolocation": {
+                "lat": "40",
+                "lon": "79"
+            },
+            "startdate": "2017-10",
+            "enddate": "2018-05",
+            "images": [],
+            "roomtype": "Studio",
+            "bathrooms": "3",
+            "bedrooms": "3",
+            "internet": "true",
+            "airconditioning": "true",
+            "washer_dryer": "false",
+            "private_bathroom": "true",
+            "wheelchair_accessible": "true",
+            "pool": "false",
+            "gym": "false"
+        }
+    }
+]`
  
 * **Error Response:**
 
