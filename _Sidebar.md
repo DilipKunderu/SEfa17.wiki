@@ -3,7 +3,7 @@
 
 * [[Back end API]]
    * [[Sublease]]
-       - [[Lease POST API|Back end API#sublease-post-lease-information]]
+       - [[Lease POST API|Back end API#lease-post-API]]
        - [[Lease GET ALL API|Back end API#sublease-get-leasemetadata]]
        - [[Lease GET API with id|Back end API#sublease-get-api-with-id]]
        - [[Lease GET API for a particular user|Back end API#sublease-get-api-with-id]]
