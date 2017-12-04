@@ -1,5 +1,98 @@
 ## Back end API Description
 
+# User
+
+## Signup API
+
+  This API is used to sign up a new user.
+
+* **URL**
+
+  `http:// IP Address:3000/signup`
+
+* **Method:**
+  
+     `POST`
+  
+* **Data Params**
+
+    ```{
+     {
+	"username": "sample_username",
+	"email": "sample_email",
+	"password": "sample_password"
+     }
+
+* **Response Codes:**
+
+  * **Success Code:** 200 <br />
+    
+  * **Error Codes:** 401 UNAUTHORIZED, 400 BAD REQUEST , 404 NOT FOUND  <br />
+  
+* **Sample Call:**
+
+    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/signup`
+
+* **Sample Request:**
+
+    `http://192.168.0.14:3000/signup/`
+  ```{
+   {
+      "username":"pallaviraman",
+      "email":"pallaviraman@ufl.edu",
+      "password":"pals"
+   }
+
+
+* **Sample Response:**
+
+  `Signed up`
+
+
+## Login API
+
+  This API is used for logging in an existing user.
+
+* **URL**
+
+  `http:// IP Address:3000/login`
+
+* **Method:**
+  
+     `POST`
+  
+* **Data Params**
+
+    `{
+                "username" : "sample_username",
+		"password" : "sample_password"
+     }`
+
+* **Response Codes:**
+
+  * **Success Code:** 200 <br />
+
+  * **Error Codes:** 401 UNAUTHORIZED,  400 BAD REQUEST, 404 NOT FOUND <br />
+  
+* **Sample Call:**
+
+    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/login`
+
+* **Sample Request:**
+
+    `http://192.168.0.14:3000/login/`
+  ```{
+  {
+     "username":"pallaviraman",
+     "password":"pals"
+  }
+
+* **Sample Response:**
+
+  `Logged in`
+
+# Sublease
+
 ## Lease POST API
 
   This API is used to post about a new apartment.
@@ -855,92 +948,3 @@
 * **Sample Response:**
 
   `Message sent`
-
-## Signup API
-
-  This API is used to sign up a new user.
-
-* **URL**
-
-  `http:// IP Address:3000/signup`
-
-* **Method:**
-  
-     `POST`
-  
-* **Data Params**
-
-    ```{
-     {
-	"username": "sample_username",
-	"email": "sample_email",
-	"password": "sample_password"
-     }
-
-* **Response Codes:**
-
-  * **Success Code:** 200 <br />
-    
-  * **Error Codes:** 401 UNAUTHORIZED, 400 BAD REQUEST , 404 NOT FOUND  <br />
-  
-* **Sample Call:**
-
-    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/signup`
-
-* **Sample Request:**
-
-    `http://192.168.0.14:3000/signup/`
-  ```{
-   {
-      "username":"pallaviraman",
-      "email":"pallaviraman@ufl.edu",
-      "password":"pals"
-   }
-
-
-* **Sample Response:**
-
-  `Signed up`
-
-
-## Login API
-
-  This API is used for logging in an existing user.
-
-* **URL**
-
-  `http:// IP Address:3000/login`
-
-* **Method:**
-  
-     `POST`
-  
-* **Data Params**
-
-    `{
-                "username" : "sample_username",
-		"password" : "sample_password"
-     }`
-
-* **Response Codes:**
-
-  * **Success Code:** 200 <br />
-
-  * **Error Codes:** 401 UNAUTHORIZED,  400 BAD REQUEST, 404 NOT FOUND <br />
-  
-* **Sample Call:**
-
-    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/login`
-
-* **Sample Request:**
-
-    `http://192.168.0.14:3000/login/`
-  ```{
-  {
-     "username":"pallaviraman",
-     "password":"pals"
-  }
-
-* **Sample Response:**
-
-  `Logged in`
