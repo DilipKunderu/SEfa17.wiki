@@ -2,17 +2,11 @@
 
 ## Table of Contents
 1. [Lease POST API](#sublease-add-api)
-1. [Sublease GET ALL API](#sublease-get-all-api)
-1. [Sublease DELETE ALL API](#sublease-delete-all-api)
-1. [Sublease GET API with id](#sublease-get-api-with-id)
-1. [Sublease DELETE API with id](#sublease-delete-api-with-id)
-1. [Sublease GET GEOSEARCH API](#sublease-get-geosearch-api)
-1. [Sublease POST lease information](#sublease-post-lease-information)
-1. [Sublease POST leasemetadata information](#sublease-post-leasemetadata-information)
-1. [Sublease GET leasemetadata](#sublease-get-leasemetadata)
-1. [Sublease GET multiple filters](#sublease-get-multiple-filters)
-1. [Sublease GET lease data posted between dates](#sublease-get-lease-data-posted-between-dates)
-1. [Sublease GET lease data posted with rents in the given range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
+1. [Lease GET ALL API](#sublease-get-all-api)
+1. [Lease GET API with id](#sublease-get-api-with-id)
+1. [Lease DELETE API with id](#sublease-delete-api-with-id)
+1. [Lease GET data between dates](#sublease-get-lease-data-posted-between-dates)
+1. [Lease GET data between price range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
 1. [Send email API](#send-email-api)
 
 ## Lease POST API
