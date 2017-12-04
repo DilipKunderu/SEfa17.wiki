@@ -2,10 +2,10 @@
 * [[Home]]
 
 * [[Back end API]]
-   * [[User]]
+   * [[User|Back end API#user]]
        - [[Signup API|Back end API#signup-api]]
        - [[Login API|Back end API#login-api]]
-   * [[Sublease]]
+   * [[Sublease|Back end API#sublease]]
        - [[Lease POST API|Back end API#lease-post-API]]
        - [[Lease GET ALL API|Back end API#lease-get-all-API]]
        - [[Lease GET API with id|Back end API#lease-get-api-with-id]]
