@@ -153,7 +153,7 @@
     `curl -X "DELETE" http://127.0.0.1:3000/delete_id?id=12334cf2`
 
 	
-## Lease GET lease data posted between dates
+## Lease GET data posted between dates
 
   This API is used to get lease data posted between two dates.
 
@@ -175,32 +175,17 @@
 
     `None`
 
-* **Success Response:**
+* **Response Codes:**
 
-  * **Code:** 200 <br />
-    **Content:** `Lease data obtained between min date and max date. `
- 
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Not found" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "No entry found in DB" }`
+  * **Success Code:** 200 <br />
+   
+  * **Error Code:** 404 NOT FOUND
 
 * **Sample Call:**
 
     `curl http://127.0.0.1:3000/date?min=2017-10&max=2018-05`
 
-## Lease GET lease data posted with rents in the given range
+## Lease GET data posted between price range
 
   This API is used to get lease data with rent ranging between minimum and the maximum price value given.
 
