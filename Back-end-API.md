@@ -14,7 +14,7 @@
   
 * **Data Params**
 
-    `{
+    ```{
 	"title": "sample apartment",
 	"owner": "saptarshi",
         "email": "ssaptarshii@ufl.edu",
@@ -40,7 +40,7 @@
 	 "pool": true,
 	 "gym": true,		
 	}
-}`
+}```
 
 * **Response Codes**
 
