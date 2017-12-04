@@ -2,6 +2,9 @@
 * [[Home]]
 
 * [[Back end API]]
+   * [[User]]
+       - [[Signup API|Back end API#signup-api]]
+       - [[Login API|Back end API#login-api]]
    * [[Sublease]]
        - [[Lease POST API|Back end API#lease-post-API]]
        - [[Lease GET ALL API|Back end API#lease-get-all-API]]
@@ -11,8 +14,5 @@
        - [[Lease GET API between dates|Back end API#lease-get-data-between-dates]]
        - [[Lease GET API between price range|Back end API#lease-get-data-between-price-range]]
        - [[Send email API|Back end API#send-email-api]]
-   * [[User]]
-       - [[Signup API|Back end API#signup-api]]
-       - [[Login API|Back end API#login-api]]
 
 * [[Front end Documentation.]]
