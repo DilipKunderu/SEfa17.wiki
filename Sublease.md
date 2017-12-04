@@ -1,1 +1,0 @@
-Lease CRUD APIs (HTTP POST, GET, and DELETE)
