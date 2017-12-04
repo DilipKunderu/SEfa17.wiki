@@ -1,14 +1,12 @@
 ## Back end API Description
 
 ## Table of Contents
-1. [Sublease ADD API](#sublease-add-api)
+1. [Lease POST API](#sublease-add-api)
 1. [Sublease GET ALL API](#sublease-get-all-api)
 1. [Sublease DELETE ALL API](#sublease-delete-all-api)
 1. [Sublease GET API with id](#sublease-get-api-with-id)
 1. [Sublease DELETE API with id](#sublease-delete-api-with-id)
 1. [Sublease GET GEOSEARCH API](#sublease-get-geosearch-api)
-1. [Signup API](#signup-api)
-1. [Login API](#login-api)
 1. [Sublease POST lease information](#sublease-post-lease-information)
 1. [Sublease POST leasemetadata information](#sublease-post-leasemetadata-information)
 1. [Sublease GET leasemetadata](#sublease-get-leasemetadata)
@@ -17,115 +15,56 @@
 1. [Sublease GET lease data posted with rents in the given range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
 1. [Send email API](#send-email-api)
 
-## Sublease ADD API
+## Lease POST API
 
-  This API is used to add or post new sublease information.
+  This API is used to post about a new apartment.
 
 * **URL**
 
-  `http:// IP Address:3000/add`
+  `http:// IP Address:3000/lease`
 
 * **Method:**
   
      `POST`
   
-*  **URL Params**
-
-   `None`
-
 * **Data Params**
 
     `{
-	"title": "some title",
+	"title": "sample apartment",
 	"owner": "saptarshi",
+        "email": "ssaptarshii@ufl.edu",
 	"location": "gainesville, Florida, USA",
 	"zipcode": 32608,
 	"description": "brief description about the apartment",
+        "rent" : 500,
 	"geolocation" : {
             "lat" : 40.12,
             "lon" : -71.34
-    },
-	"details": {
-		"accomodates": 1,
-		"bathrooms": 1,
-		"bathroomtype": "private",
-		"bedrooms": 2,
-		"studio": false,
-		"beds": 2,
-		"petfriendly": true,
-		"propertytype": "private",
-		"roomtype": "private room"
-	},
-	"amenities": {
-		"kitchen": true,
-		"internet": false,
-		"tv": true,
-		"essentials": false,
-		"shampoo": true,
-		"heating": false,
-		"airconditioning": true,
-		"washer": true,
-		"dryer": true,
-		"free_parking_on_premises": true,
-		"free_parking_on_street": false,
-		"paid_parking_off_premises": false,
-		"wireless_internet": true,
-		"cable_tv": true,
-		"family_or_kid_friendly": true,
-		"suitable_for_events": false,
-		"smoking_allowed": false,
-		"wheelchair_accessible": true,
-		"elevator": true,
-		"indoor_fireplace": false,
-		"buzzer_or_wireless_intercom": false,
-		"doorman": false,
-		"pool": true,
-		"hottub": true,
-		"gym": true,
-		"hangers": true,
-		"laptop_friendly_workspace": true,
-		"private_entrance": false,
-		"window_guards": false,
-		"bathtub": true
-	},
-	"house_roles": ["No smoking",
-		"No parties or events",
-		"Check in time is 12PM (noon) - 5PM"
-	]
+         },
+         "startdate":"2017-11",
+         "enddate" : "2018-05",
+         "images" : [array of images],
+         "bathrooms": 1,
+	 "bedrooms": 2,
+	 "roomtype": "private room"
+	 "internet": false,
+	 "airconditioning": true,
+	 "washer_dryer": true,
+	 "free_parking_on_premises": true,
+         "wheelchair_accessible": true,
+	 "pool": true,
+	 "gym": true,		
+	}
 }`
 
-* **Success Response:**
+* **Response Codes**
 
-  * **Code:** 200 <br />
-    **Content:** 
-   `{ 
-     "_index": "housing",
-     "_type": "lease",
-     "_id": "5a24298a0d50dcaec23c4c29000002",
-     "_version": 1,
-     "result": "created",
-     "_shards": {
-         "total": 2,
-         "successful": 1,
-         "failed": 0
-    },
-    "created": true
- }`
- 
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "JSON Invalid" }`
-
+  * **Success Code:** 200 <br />
+  * **Error Codes:** 401 UNAUTHORIZED, 400 BAD REQUEST 
+   
 * **Sample Call:**
 
-    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/add`
-
+    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/lease`
 
 ## Sublease GET ALL API
 
@@ -133,270 +72,19 @@
 
 * **URL**
 
-  `http:// IP Address:3000/get`
+  `http:// IP Address:3000/lease`
 
 * **Method:**
   
      `GET`
-  
-*  **URL Params**
-
-   `None`
-
-* **Data Params**
-
-    `None`
-
-* **Success Response:**
-
-  * **Code:** 200 <br />
-    **Content:** `{
-    "took": 478,
-    "timed_out": false,
-    "_shards": {
-        "total": 5,
-        "successful": 5,
-        "skipped": 0,
-        "failed": 0
-    },
-    "hits": {
-        "total": 9,
-        "max_score": 1,
-        "hits": [
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a136ca404ef29aec23c101d000005",
-                "_score": 1,
-                "_source": {}
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a136943015683aec23c101d000002",
-                "_score": 1,
-                "_source": {
-                    "owner": "",
-                    "zipcode": "",
-                    "description": "",
-                    "roomtype": "",
-                    "bathrooms": "",
-                    "bedrooms": "",
-                    "airconditioning": false,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a136c310c9f7faec23c101d000004",
-                "_score": 1,
-                "_source": {
-                    "owner": "",
-                    "zipcode": "",
-                    "description": "",
-                    "roomtype": "",
-                    "bathrooms": "",
-                    "bedrooms": "",
-                    "airconditioning": false,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a21d4ac0c264daec23cc42c000002",
-                "_score": 1,
-                "_source": {
-                    "owner": "abc",
-                    "location": "fefefwef",
-                    "zipcode": "342342354",
-                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "roomtype": "edfsef",
-                    "bathrooms": "fef,efwef",
-                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "airconditioning": true,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a1f8412005925aec23cd831000004",
-                "_score": 1,
-                "_source": {
-                    "owner": "abc",
-                    "location": "fefefwef",
-                    "zipcode": "342342354",
-                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "roomtype": "edfsef",
-                    "bathrooms": "fef,efwef",
-                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "airconditioning": true,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a21b33d016250aec23c281d000003",
-                "_score": 1,
-                "_source": {
-                    "owner": "abc",
-                    "location": "fefefwef",
-                    "zipcode": "342342354",
-                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "roomtype": "edfsef",
-                    "bathrooms": "fef,efwef",
-                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "airconditioning": true,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a24298a0d50dcaec23c4c29000002",
-                "_score": 1,
-                "_source": {
-                    "owner": "abc",
-                    "location": "fefefwef",
-                    "zipcode": "342342354",
-                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "roomtype": "edfsef",
-                    "bathrooms": "fef,efwef",
-                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "airconditioning": true,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a1369bb090694aec23c101d000003",
-                "_score": 1,
-                "_source": {
-                    "owner": "",
-                    "zipcode": "",
-                    "description": "",
-                    "roomtype": "",
-                    "bathrooms": "",
-                    "bedrooms": "",
-                    "airconditioning": false,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            },
-            {
-                "_index": "housing",
-                "_type": "lease",
-                "_id": "5a21b40c0df5eaaec23c9013000003",
-                "_score": 1,
-                "_source": {
-                    "owner": "abc",
-                    "location": "fefefwef",
-                    "zipcode": "342342354",
-                    "description": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "roomtype": "edfsef",
-                    "bathrooms": "fef,efwef",
-                    "bedrooms": "ikabefoiuiuhoawefd oihoef oihwdoa wsfdo i",
-                    "airconditioning": true,
-                    "washer_dryer": true,
-                    "wheelchair_accessible": true,
-                    "pool": true,
-                    "gym": true
-                }
-            }
-        ]
-    }
-}`
  
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Invalid Request" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "No entry found in DB" }`
+* **Success Response:** 200
+ 
+* **Error Response:** 401 UNAUTHORIZED, 404 NOT FOUND
 
 * **Sample Call:**
 
-    `curl http://127.0.0.1:3000/get`
-
-
-
-## Sublease DELETE ALL API
-
-  This API is used to delete all the listings present in the DB.
-
-* **URL**
-
-  `http:// IP Address:3000/delete`
-
-* **Method:**
-  
-     `DELETE`
-  
-*  **URL Params**
-
-   `None`
-
-* **Data Params**
-
-    `None`
-
-* **Success Response:**
-
-  * **Code:** 200 <br />
-    **Content:** `[{ true }]`
- 
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Invalid Request" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "No entry found in DB" }`
-
-* **Sample Call:**
-
-    `curl -X "DELETE" http://127.0.0.1:3000/delete`
+    `curl http://127.0.0.1:3000/lease`
 
 
 ## Sublease GET API with id
