@@ -153,9 +153,9 @@
     `curl -X "DELETE" http://127.0.0.1:3000/delete_id?id=12334cf2`
 
 	
-## Lease GET data posted between dates
+## Lease GET data between dates
 
-  This API is used to get lease data posted between two dates.
+  This API is used to get lease data between two dates.
 
 * **URL**
 
@@ -185,7 +185,7 @@
 
     `curl http://127.0.0.1:3000/date?min=2017-10&max=2018-05`
 
-## Lease GET data posted between price range
+## Lease GET data between price range
 
   This API is used to get lease data with rent ranging between minimum and the maximum price value given.
 
