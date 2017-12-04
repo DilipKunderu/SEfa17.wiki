@@ -5,8 +5,8 @@
 1. [Lease GET ALL API](#sublease-get-all-api)
 1. [Lease GET API with id](#sublease-get-api-with-id)
 1. [Lease DELETE API with id](#sublease-delete-api-with-id)
-1. [Lease GET data between dates](#sublease-get-lease-data-posted-between-dates)
-1. [Lease GET data between price range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
+1. [Lease GET API between dates](#sublease-get-lease-data-posted-between-dates)
+1. [Lease GET API between price range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
 1. [Send email API](#send-email-api)
 
 ## Lease POST API
@@ -81,7 +81,7 @@
     `curl http://127.0.0.1:3000/lease`
 
 
-## Sublease GET API with id
+## Lease GET API with id
 
   This API is used to get a specific listing information, if it is present in the DB corresponding to a particular id.
 
@@ -89,7 +89,6 @@
 
   `http:// IP Address:3000/get_id?id=some id`
 
-   **Sample URL**: `http://localhost:3000/get_id?id=5a1f83f70a5f41aec23cd831000003`
 
 * **Method:**
   
@@ -109,8 +108,34 @@
 
     `curl http://127.0.0.1:3000/get_id?id=12345cf234`
 
+## Lease GET API for a particular user
 
-## Sublease DELETE API with id
+  This API is used to get listing information specific to the user.
+
+* **URL**
+
+  `http:// IP Address:3000/mylease?name=some_name`
+
+* **Method:**
+  
+     `GET`
+  
+*  **URL Params**
+
+   `id`
+
+* **Response Codes:**
+
+  * **Success Code:** 200 <br />
+   
+  * **Error Code:** 404 NOT FOUND
+
+* **Sample Call:**
+
+    `curl http://127.0.0.1:3000/mylease?name=some_name`
+
+
+## Lease DELETE API with id
 
   This API is used to delete the listing present in the DB corresponding to a particular id.
 
@@ -137,7 +162,7 @@
     `curl -X "DELETE" http://127.0.0.1:3000/delete_id?id=12334cf2`
 
 	
-## Sublease GET lease data posted between dates
+## Lease GET lease data posted between dates
 
   This API is used to get lease data posted between two dates.
 
@@ -184,7 +209,7 @@
 
     `curl http://127.0.0.1:3000/date?min=2017-10&max=2018-05`
 
-## Sublease GET lease data posted with rents in the given range
+## Lease GET lease data posted with rents in the given range
 
   This API is used to get lease data with rent ranging between minimum and the maximum price value given.
 
