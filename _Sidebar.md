@@ -13,6 +13,6 @@
        - [[Send email API|Back end API#send-email-api]]
    * [[User]]
        - [[Signup API|Back end API#signup-api]]
-       - [[Login API|Back end API#user-login-api]]
+       - [[Login API|Back end API#login-api]]
 
 * [[Front end Documentation.]]
