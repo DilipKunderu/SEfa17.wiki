@@ -12,7 +12,7 @@
        - [[Lease GET API between price range|Back end API#sublease-get-lease-data-posted-with-rents-in-the-given-range]]
        - [[Send email API|Back end API#send-email-api]]
    * [[User]]
-       - [[Sign up API|Back end API#user-sign-up-api]]
+       - [[Signup API|Back end API#signup-api]]
        - [[Login API|Back end API#user-login-api]]
 
 * [[Front end Documentation.]]
