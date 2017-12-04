@@ -1,14 +1,5 @@
 ## Back end API Description
 
-## Table of Contents
-1. [Lease POST API](#sublease-add-api)
-1. [Lease GET ALL API](#sublease-get-all-api)
-1. [Lease GET API with id](#sublease-get-api-with-id)
-1. [Lease DELETE API with id](#sublease-delete-api-with-id)
-1. [Lease GET API between dates](#sublease-get-lease-data-posted-between-dates)
-1. [Lease GET API between price range](#sublease-get-lease-data-posted-with-rents-in-the-given-range)
-1. [Send email API](#send-email-api)
-
 ## Lease POST API
 
   This API is used to post about a new apartment.
@@ -60,7 +51,7 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/lease`
 
-## Sublease GET ALL API
+## Lease GET ALL API
 
   This API is used to get all the listings information present in the DB.
 
