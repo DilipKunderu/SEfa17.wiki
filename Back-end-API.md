@@ -7,7 +7,7 @@
 1. [Sublease GET API with id](#sublease-get-api-with-id)
 1. [Sublease DELETE API with id](#sublease-delete-api-with-id)
 1. [Sublease GET GEOSEARCH API](#sublease-get-geosearch-api)
-1. [Sign up API](#signup-api)
+1. [Signup API](#signup-api)
 1. [Login API](#login-api)
 1. [Sublease POST lease information](#sublease-post-lease-information)
 1. [Sublease POST leasemetadata information](#sublease-post-leasemetadata-information)
@@ -1775,7 +1775,7 @@
 
     `curl -H "Content-Type: application/json" -X POST -d '<your json data> http://127.0.0.1:3000/sendemail`
 
-## Sign-up API
+## Signup API
 
   This API is used to sign up a new user.
 
