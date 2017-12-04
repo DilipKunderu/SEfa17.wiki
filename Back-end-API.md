@@ -573,46 +573,6 @@
     {
         "_index": "housing",
         "_type": "leasemetadata",
-        "_id": "59fc091a0bef372792a0a84a000003",
-        "_score": 2,
-        "_source": {
-            "searchid": "1232",
-            "title": "Private room in a co-living hubhouse",
-            "rent": "400",
-            "geolocation": {
-                "lat": "41",
-                "lon": "79"
-            },
-            "startdate": "2017-11",
-            "enddate": "2018-05",
-            "images": [
-                "image-59fc091a0bb15e2792a0a84a000002.jpg"
-            ]
-        }
-    },
-    {
-        "_index": "housing",
-        "_type": "leasemetadata",
-        "_id": "59fc097b0e82992792a0a84a000005",
-        "_score": 2,
-        "_source": {
-            "searchid": "1233",
-            "title": "Private Room in Pool Home Near UF",
-            "rent": "450",
-            "geolocation": {
-                "lat": "40",
-                "lon": "80"
-            },
-            "startdate": "2017-12",
-            "enddate": "2018-05",
-            "images": [
-                "image-59fc097b0e6fe22792a0a84a000004.jpg"
-            ]
-        }
-    },
-    {
-        "_index": "housing",
-        "_type": "leasemetadata",
         "_id": "5a12399504d7bf2792a09814000005",
         "_score": 2,
         "_source": {
@@ -699,26 +659,11 @@
 
     `None`
 
-* **Success Response:**
+* **Response Codes:**
 
-  * **Code:** 200 <br />
-    **Content:** `Lease data obtained ranging between minimum rent and maximum rent provided. `
- 
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Not found" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "No entry found in DB" }`
+  * **Success Code:** 200 <br />
+   
+  * **Error Code:** 404 NOT FOUND
 
 * **Sample Call:**
 
@@ -731,26 +676,6 @@
 * **Sample Response:**
 
   ```{
-    {
-        "_index": "housing",
-        "_type": "leasemetadata",
-        "_id": "59fc0a1e0e556a2792a0a84a000009",
-        "_score": 1,
-        "_source": {
-            "searchid": "1235",
-            "title": "Modern Family Home",
-            "rent": "600",
-            "geolocation": {
-                "lat": "41",
-                "lon": "81"
-            },
-            "startdate": "2017-10",
-            "enddate": "2018-06",
-            "images": [
-                "image-59fc0a1e0e3ce82792a0a84a000008.jpg"
-            ]
-        }
-    },
     {
         "_index": "housing",
         "_type": "leasemetadata",
@@ -782,26 +707,6 @@
             "wheelchair_accessible": "true",
             "pool": "false",
             "gym": "false"
-        }
-    },
-    {
-        "_index": "housing",
-        "_type": "leasemetadata",
-        "_id": "59fc09e6056b402792a0a84a000007",
-        "_score": 1,
-        "_source": {
-            "searchid": "1234",
-            "title": "Serene Millhopper Quiet Neighborhood",
-            "rent": "550",
-            "geolocation": {
-                "lat": "40",
-                "lon": "81"
-            },
-            "startdate": "2017-12",
-            "enddate": "2018-06",
-            "images": [
-                "image-59fc09e60556032792a0a84a000006.jpg"
-            ]
         }
     },
     {
