@@ -16,3 +16,13 @@
        - [[Send email API|Back end API#send-email-api]]
 
 * [[Front end Documentation.]]
+   * [[User account|Front end Documentation.#user-account]]
+       - [[Sign Up|Front end Documentation.#sign-up]]
+       - [[Login|Front end Documentation.#login]]
+   * [[Home|Front end Documentation.#home]]
+       - [[Price range filter|Front end Documentation.#price-range-filter]]
+       - [[Date range filter|Front end Documentation.#date-range-filter]]
+       - [[Show Map|Front end Documentation.#show-map]]
+       - [[Requesting a lease|Front end Documentation.#requesting-a-lease]]
+       - [[Discover hosting|Front end Documentation.#discover-hosting]]
+
