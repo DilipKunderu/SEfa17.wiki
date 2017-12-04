@@ -1,6 +1,6 @@
-##  SignUp Page
+##  User Account
 
-### 1) Account Registration
+### 1) Sign Up
 
 In order to create an account for posting or searching for a new lease, the user needs to signup in the signup page:
 
@@ -30,7 +30,7 @@ After entering these details, the user needs to click on <kbd>Register</kbd> and
 ![Account Creation](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/signup.gif)
 
 
-### 2) Login to your account
+### 2) Login
 
 After Creating an account, the user can log in to his account anytime by entering the following credentials in the login page.
 
@@ -53,7 +53,7 @@ After entering these credentials, the user needs to click on the <kbd>Login</kbd
 
 **4. Wrong Credentials:** Email or password is not correct.
 
-## Home Page
+## Home
 
 ### 1) Home page of the application specific to the user logged in with the logged in user information displayed.
 
@@ -68,7 +68,7 @@ The user can filter the listings based on the range of the rent selected.
 
 ![Rent filter](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/pricefilter.gif)
 
-### 3) Date Range filter
+### 3) Date range filter
 
 The user can filter the listings available between the chosen start date and end date.
 
