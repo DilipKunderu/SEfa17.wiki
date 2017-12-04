@@ -734,101 +734,6 @@
 
     `curl http://127.0.0.1:3000/geosearch?lat=40.12&lon=-12.30`
 
-## User Sign-up API
-
-  This API is used to sign up a new user.
-
-* **URL**
-
-  `http:// IP Address:3000/signup`
-
-* **Method:**
-  
-     `POST`
-  
-*  **URL Params**
-
-   `None`
-
-* **Data Params**
-
-    `{
-	"username": "sample_username",
-	"email": "sample_email",
-	"password": "sample_password"
-	}`
-
-* **Success Response:**
-
-  * **Code:** 200 <br />
-    **Content:** `Signed up`
- 
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Not Signed up" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "NOT FOUND" }`
-
-* **Sample Call:**
-
-    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/signup`
-
-## User Login API
-
-  This API is used for logging in an existing user.
-
-* **URL**
-
-  `http:// IP Address:3000/login?username=sapt`
-
-* **Method:**
-  
-     `POST`
-  
-*  **URL Params**
-
-   `username`
-
-* **Data Params**
-
-    `{
-		"password" : "sample_password"
-    }`
-
-* **Success Response:**
-
-  * **Code:** 200 <br />
-    **Content:** `Success`
- 
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Failure" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "NOT FOUND" }`
-
-* **Sample Call:**
-
-    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/login?username=sapt`
 
 ## Sublease POST lease information
 
@@ -1850,38 +1755,81 @@
 
 * **Method:**
   
-     `GET`
+     `POST`
   
-*  **URL Params**
-
-   `sender email id, subject, email body`
-
 * **Data Params**
 
-    `None`
+    `{
+	"to": "receipient_emailidsample_username",
+	"subject": "email_subject",
+	"text": "email_content"
+	}`
 
-* **Success Response:**
+* **Response Code:**
 
-  * **Code:** 200 <br />
-    **Content:** `message sent`
+  * **Success Code:** 200 
  
-* **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Message not sent" }`
-
-
-  OR
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "error" }`
+  * **Error Codes:** 401 UNAUTHORIZED, 400 BAD REQUEST, 404 NOT FOUND
 
 * **Sample Call:**
 
-    `curl http://127.0.0.1:3000/sendemail?to=sampleuser@gmail.com&subject=samplesubject&text=samplebody`
+    `curl -H "Content-Type: application/json" -X POST -d '<your json data> http://127.0.0.1:3000/sendemail`
 
+## User Sign-up API
+
+  This API is used to sign up a new user.
+
+* **URL**
+
+  `http:// IP Address:3000/signup`
+
+* **Method:**
+  
+     `POST`
+  
+* **Data Params**
+
+    `{
+	"username": "sample_username",
+	"email": "sample_email",
+	"password": "sample_password"
+	}`
+
+* **Response Codes:**
+
+  * ** Success Code:** 200 <br />
+    
+  * **Error Codes:** 401 UNAUTHORIZED, 400 BAD REQUEST , 404 NOT FOUND  <br />
+  
+* **Sample Call:**
+
+    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/signup`
+
+## User Login API
+
+  This API is used for logging in an existing user.
+
+* **URL**
+
+  `http:// IP Address:3000/login`
+
+* **Method:**
+  
+     `POST`
+  
+* **Data Params**
+
+    `{
+                "username" : "sample_username",
+		"password" : "sample_password"
+     }`
+
+* **Response Codes:**
+
+  * **Success Code:** 200 <br />
+
+  * **Error Codes:** 401 UNAUTHORIZED,  400 BAD REQUEST, 404 NOT FOUND <br />
+  
+* **Sample Call:**
+
+    `curl -H "Content-Type: application/json" -X POST -d '<your json data>' http://127.0.0.1:3000/login`
