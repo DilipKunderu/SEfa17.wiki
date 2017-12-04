@@ -87,6 +87,8 @@ the number of guests, he/she can request the owner for more details by sending a
 
 ![Lease Request](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/requestlease.gif)
 
+![Mail sent to owner](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/mail.png)
+
 ### 6)Discover hosting
 
 The user can post a new sublease listing with details regarding the location, description , amenities and rent of the unit. The user can also submit images of the listing.
