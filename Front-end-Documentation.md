@@ -12,7 +12,8 @@ In order to create an account for posting or searching for a new lease, the user
 
 * Confirm Password: The user needs to re-enter the password again and the values in password and confirm password fields should match.
 
- 
+![Account Creation](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/signup.gif) 
+
 After entering these details, the user needs to click on <kbd>Register</kbd> and if the account creation is successful, the user is taken to his Login page. If the account creation is unsuccessful, an appropriate alert is popped up to inform the user about the error. 
 
 ### Expected Outputs:
@@ -26,8 +27,6 @@ After entering these details, the user needs to click on <kbd>Register</kbd> and
 **4. Email can't be empty for registration:** This implies that the user tried to register for an account without entering an e-mail id.
 
 **5. Password and Confirm password does not match:** The values entered by user for password and confirm password fields do not match.
-
-![Account Creation](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/signup.gif)
 
 
 ### Login
