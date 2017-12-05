@@ -1,6 +1,6 @@
 #  User Account
 
-### 1. Sign Up
+### Sign Up
 
 In order to create an account for posting or searching for a new lease, the user needs to signup in the signup page:
 
@@ -25,10 +25,12 @@ In order to create an account for posting or searching for a new lease, the user
 * **Password and Confirm password does not match:** The values entered by user for password and confirm password fields do not match.
 
 ![Account Creation](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/signup.gif) 
+<br>
+<br>
+<br>
+<br>
 
-
-
-## 2. Login
+## Login
 
 User can log in to his account anytime by entering the following credentials in the login page.
 
@@ -48,49 +50,70 @@ User can log in to his account anytime by entering the following credentials in 
 
 
 ![Login](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/login.gif)
-
+<br>
+<br>
+<br>
+<br>
 
 # Sublease
-## 1. Home
+## Home
 
 
 After logging in, the application takes the user location and shows listings surrounding the user location.
 The user is provided with multiple filters such as the Type of home, Rent range and start and end date to filter the sublease listings.
 
 ![Home page](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/Home.png)
+<br>
+<br>
+<br>
+<br>
 
-
-## 2.Price range filter
+## Price range filter
 
 The user can filter the listings based on the range of the rent selected.
 
 ![Rent filter](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/pricefilter.gif)
+<br>
+<br>
+<br>
+<br>
 
-
-## 3. Date range filter
+## Date range filter
 
 The user can filter the listings available between the chosen start date and end date.
 
 ![Date filter](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/datefilter.gif)
+<br>
+<br>
+<br>
+<br>
 
-
-## 4. Show Map
+## Show Map
 
 Locations of the listings are shown in Google maps by selecting the Show Map checkbox.
 
 ![Show Map](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/Show%20map.png)
+<br>
+<br>
+<br>
+<br>
 
-
-## 5. Requesting a lease
+## Requesting a lease
 
 The user can request a lease by selecting one of the listing tiles displayed on the home page and after entering the check in and check out date and the number of guests, he/she can request the owner for more details by sending an email with user information put in the body of the email.
 
 ![Lease Request](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/requestlease.gif)
-
+<br>
+<br>
+<br>
+<br>
 ![Mail sent to owner](https://github.com/DilipKunderu/SEfa17/blob/master/documentation/GIFs/mail.png)
+<br>
+<br>
+<br>
+<br>
 
-
-## 6. Discover hosting
+## Discover hosting
 
 The user can post a new sublease listing with details regarding the location, description , amenities and rent of the unit. The user can also submit images of the listing.
 
